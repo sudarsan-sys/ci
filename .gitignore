@@ -1,0 +1,51 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+build/
+.vercel/
+.turbo/
+.next-cache/
+*.tsbuildinfo
+
+# Env & secrets (keep only .env.example in git)
+.env
+.env.*
+!.env.example
+!.env.local.example
+.env.local
+
+# Logs & debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Testing / coverage
+coverage/
+.jest/
+.playwright/
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Misc caches
+.cache/
+.parcel-cache/
+.eslintcache
+stylelintcache
+.nextlint
+tailwind.config.js.timestamp*
+
+# Mongo/DB dumps
+dump/
+*.mongodb
